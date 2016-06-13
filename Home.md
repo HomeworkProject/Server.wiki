@@ -8,5 +8,5 @@ Feel free to visit back later or contact me, if you need some information.
 - [Provider Discovery](https://github.com/MarkL4YG/Homework_Server/wiki/Provider-discovery)  
 
 ## Protocol information
-- [TCP plaintext documentation](https://github.com/MarkL4YG/Homework_Server/wiki/Protocol-information-(plaintext;-TCP))  
+- [TCP plaintext documentation](https://github.com/MarkL4YG/Homework_Server/wiki/Protocol-info-(plaintext-TCP))  
 
