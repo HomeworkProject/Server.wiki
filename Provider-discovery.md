@@ -4,20 +4,21 @@
 This service is meant to provide a list of servers registered to me.  
 Meaning that clients can use said list to allow easier configuration.  
 
-It provides:
-- A friendly name of the provider
-- Country of the provider
-- Postal code
+It provides this information about the provider:  
+- A friendly name  
+- IP/Domain and Port  
+- Country  
+- Postal code  
 
 It may provide:
-- Additional information such as the Port
 - Additional information on the encryption support
 - Additional information on other settings
 
 ## How to use it
 Query the sources.json [here](http://schule.m-lessmann.de/hwserver/sources.json).
 
-It's structure is as follows: 
+### It's structure is as follows: 
+(Fields in brackets are optional!)
 ```
 {
 
@@ -28,7 +29,8 @@ It's structure is as follows:
 			"address": "ip or domain",
 			"port": 11900,
 			"country": "DE",
-			"postal": "25486"
+			"postal": "25486"(,
+			"optional": {<optional information(documentation will follow)>})
 		}
 	
 	]
