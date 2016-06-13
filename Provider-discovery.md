@@ -40,5 +40,11 @@ Query the sources.json [here](http://schule.m-lessmann.de/hwserver/sources.json)
 
 }
 ```
-
+### Optional values
+Currently the following fields may occur in the optional-object:
+- "tcp_plaintext_enabled"\<boolean\>  
+- "tcp_encrypted_enabled"\<boolean\>  
+  
+  
+## DNS-SRV
 You may also search for SRV-DNS entries.
