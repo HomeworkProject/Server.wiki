@@ -3,9 +3,10 @@
 
 This is the Syntax and command information for unencrypted TCP connections to the server  
 - Default tcp-plaintext-port is 11900  
+- Messages end with ```CRLF``` or ```LF```
 - Communication is in valid JSON [see JSON.org](http://json.org)  
 - Command is a sample of what the client should send  
-- Response is the response if successful  
+- Response is the response of the server if successful  
 
 ## Status:
 The server provides status information in almost every response  
