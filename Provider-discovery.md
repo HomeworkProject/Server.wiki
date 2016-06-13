@@ -44,6 +44,7 @@ Query the sources.json [here](http://schule.m-lessmann.de/hwserver/sources.json)
 Currently the following fields may occur in the optional-object:
 - "tcp_plaintext_enabled"\<boolean\>  
 - "tcp_encrypted_enabled"\<boolean\>  
+- "tcp_protocol_version"\<String\>  
   
   
 ## DNS-SRV
