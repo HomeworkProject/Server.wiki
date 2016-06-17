@@ -1,6 +1,7 @@
 # Communication Identifiers
 
-- Are tags added to the upper-most JSONObject of the client request that will be reused by the server for EACH answer it sends corresponding to the associated request.  
+- Are tags added to the upper-most JSONObject of the client request.  
+- They will be reused by the server for EACH answer it sends corresponding to the associated request.  
 
 ## On single requests
 
