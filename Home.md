@@ -6,7 +6,8 @@ Feel free to visit back later or contact me, if you need some information.
 
 ## General information
 - [Provider Discovery](https://github.com/MarkL4YG/Homework_Server/wiki/Provider-discovery)  
-- [Communication Identifiers](https://github.com/MarkL4YG/Homework_Server/wiki/Communication-IDs)
+- [Communication Identifiers](https://github.com/MarkL4YG/Homework_Server/wiki/Communication-IDs)  
+
 ## Protocol information
 - [TCP plaintext documentation](https://github.com/MarkL4YG/Homework_Server/wiki/Protocol-info-(plaintext-TCP))  
 
