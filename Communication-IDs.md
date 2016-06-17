@@ -13,6 +13,7 @@
 - In request chains, every request can contain it's own ID, so the client can determine to which request the answers belong  
 - Negated IDs will indicate the same as above for each request  
 - When the chain has been finished, the status "OK" with ID ```0``` will be send as the last message.
+- In fact: Not providing IDs in chains could end very painful for client developers, but the server won't care and just generate one for each element that's missing one.
 
 ## Example
 ##### Client be like  
