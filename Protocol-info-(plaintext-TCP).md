@@ -1,7 +1,5 @@
 # Syntax-Help for Syntax version 1.0.0.X
-##### Last updated: 2016-06-17T18:25:00+0200
-
-## ___WARNING_SERVER_RESPONSES_MAY_CHANGE_SOON___
+##### Last updated: 2016-06-17T19:40:00+0200
 
 This is the Syntax and command information for unencrypted TCP connections to the server  
 - Default tcp-plaintext-port is 11900  
@@ -9,7 +7,12 @@ This is the Syntax and command information for unencrypted TCP connections to th
 - Communication is in valid JSON [see JSON.org](http://json.org)  
 - Command is a sample of what the client should send  
 - Response is the response of the server if successful  
-
+  
+  
+## ___WARNING_SERVER_RESPONSES_MAY_CHANGE_SOON___
+Due to upcoming protocol changes, e.g. the Communication IDs the following can be considered deprecated!
+  
+  
 ## Status:
 The server provides status information in almost every response  
 As expected it will be embedded into JSON with two fields:  
