@@ -10,8 +10,8 @@ This is the Syntax and command information for unencrypted TCP connections to th
   
   
 ## ___WARNING_SERVER_RESPONSES_MAY_CHANGE_SOON___
-Due to upcoming protocol changes, e.g. the Communication IDs the following can be considered deprecated!
-  
+Due to upcoming protocol changes, e.g. the Communication IDs the following can be considered deprecated!  
+(Of course excluding the syntax version check!)
   
 ## Status:
 The server provides status information in almost every response  
