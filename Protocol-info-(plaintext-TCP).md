@@ -1,5 +1,7 @@
-# Syntax-Help for Syntax version 1.0.0.0
-##### Last updated: 2016-06-13T18:20:00+0200
+# Syntax-Help for Syntax version 1.0.0.X
+##### Last updated: 2016-06-17T18:25:00+0200
+
+## ___WARNING_SERVER_RESPONSES_MAY_CHANGE_SOON___
 
 This is the Syntax and command information for unencrypted TCP connections to the server  
 - Default tcp-plaintext-port is 11900  
@@ -18,13 +20,18 @@ As expected it will be embedded into JSON with two fields:
 Just like the status the server may send error information:  
 - "type"\<String\> WILL BE "error"
 - "error"\<String\> errorType
-- "error_message"\<String\> guess what this is
+- "error_message"\<String\> guess what this is  
+  
+##### Additions in 1.0.0.1
+* Permission-Errors (insuff-perm) will use status 403(FORBIDDEN)
+* Permission-Errors will provide a "perm" key which indicates the permission failed on  
+e.g. ```"perm": "has:hw_add"```  .  
 
-## .  
+###### .  
 
 ## ::IMPORTANT: ALWAYS CHECK THE SERVERs SYNTAX VERSION!::  
 
-## . 
+###### . 
 
 ## GetInfo
 ### Protocoll information
